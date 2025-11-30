@@ -11,6 +11,6 @@ sub.o:sub.cpp
 	$(CXX) $(CFLAGS) sub.cpp
 
 clean:
-	rm -f *.exe *.o
+	rm -f *.exe *.o out
 
 .PHONY: out

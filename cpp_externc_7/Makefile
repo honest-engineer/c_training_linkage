@@ -7,6 +7,6 @@ main.o:main.c
 	$(CC) -c main.c
 
 clean:
-	rm -f *.exe *.o
+	rm -f *.exe *.o out
 
 .PHONY: out

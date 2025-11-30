@@ -9,6 +9,6 @@ sub.o:sub.c
 	$(CC) -c sub.c
 
 clean:
-	rm -f *.exe *.o
+	rm -f *.exe *.o out
 
 .PHONY: out

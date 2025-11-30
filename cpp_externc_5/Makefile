@@ -11,6 +11,6 @@ sub.o:sub.c
 	$(CC) $(CFLAGS) sub.c
 
 clean:
-	rm -f *.exe *.o
+	rm -f *.exe *.o out
 
 .PHONY: out
